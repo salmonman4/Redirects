@@ -1,0 +1,5 @@
+loadstring(
+    game:HttpGet(
+        'https://raw.githubusercontent.com/salmonman4/Nexis-Hub/refs/heads/main/Universal%20AI%20Chatbot'
+    )
+)()
